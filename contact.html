@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantine Azimut - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="view-transition" content="same-origin">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="logo_institut-superieur-azimut-isa_20190801183548.jpg" alt="logo">
+                <h1>Cazimut</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="inscription.html"><i class="fas fa-user-plus"></i> Inscription</a></li>
+                <li><a href="menu.html"><i class="fas fa-utensil-spoon"></i> Menus</a></li>
+                <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+     <p class="tp-note">Attention : ce site web n'est qu'un TP et n'est pas destiné à un usage réel</p>
+    <main class="form-container">
+        <h2><i class="fas fa-envelope"></i> Contactez-nous</h2>
+        
+        <div class="contact-info">
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Adresse</h3>
+                <p>NKOLFOULOU<br>GMI-SOA</p>
+            </div>
+            <div class="info-card">
+                <i class="fa-brands fa-whatsapp"></i>
+                <h3><a href="https://wa.me/656625382">Discutons sur Whatsapp</a></h3>
+                <p>656625382</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <h3>Horaires</h3>
+                <p>Lun-Ven: 8h-18h</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-briefcase"></i>
+                <h3><a href="https://wa.me/656625382">Postuler pour le poste serveur</a></h3>
+                <p>Lun-Ven: 12h</p>
+            </div>
+        </div>
+
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="contactNom"><i class="fas fa-user"></i> Nom :</label>
+                <input type="text" id="contactNom" placeholder="Votre nom">
+                <span class="error-message" id="contactNomError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="contactEmail"><i class="fas fa-envelope"></i> Email :</label>
+                <input type="email" id="contactEmail" placeholder="votre@email.com">
+                <span class="error-message" id="contactEmailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="contactSujet"><i class="fas fa-tag"></i> Sujet :</label>
+                <select id="contactSujet">
+                    <option value="">Sélectionnez un sujet</option>
+                    <option value="inscription">Inscription</option>
+                    <option value="menu">Menu/Allergies</option>
+                    <option value="facturation">Facturation</option>
+                    <option value="autre">Autre</option>
+                </select>
+                <span class="error-message" id="contactSujetError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="contactMessage"><i class="fas fa-comment"></i> Message :</label>
+                <textarea id="contactMessage" rows="5" placeholder="Votre message..."></textarea>
+                <span class="error-message" id="contactMessageError"></span>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Envoyer</button>
+                <button type="reset" class="btn secondary"><i class="fas fa-redo"></i> Réinitialiser</button>
+            </div>
+        </form>
+
+        <div id="contactConfirmation" class="confirmation hidden">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message envoyé !</h3>
+            <p>Nous vous répondrons dans les plus brefs délais.</p>
+            <button onclick="location.href='index.html'" class="btn">Retour à l'accueil</button>
+        </div>
+    </main>
+
+    <footer>
+       <div class="footer-bottom">
+        <p>&copy; 2026 Projet Azimut - Tous droits réservés.</p>
+       </div>
+   </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

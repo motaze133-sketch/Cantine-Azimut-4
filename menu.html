@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantine Azimut - Menus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="view-transition" content="same-origin">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="logo_institut-superieur-azimut-isa_20190801183548.jpg" alt="logo">
+                <h1>Cazimut</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="inscription.html"><i class="fas fa-user-plus"></i> Inscription</a></li>
+                <li><a href="menu.html" class="active"><i class="fas fa-utensil-spoon"></i> Menus</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <p class="tp-note">Attention : ce site web n'est qu'un TP et n'est pas destiné à un usage réel</p>
+
+
+    <div class="sujet">
+        <p>
+            <h1>Mune de la semaine</h1>
+            <h3>Bonne degustation</h3>
+        </p>
+    </div>
+    <div class="cart-status">
+        <h3>Plats selectionnés :</h3><span  class="conteur"  id="cart-count">0</span>
+    </div>
+    <main class="manger">
+        <div class="jour">
+            <h2>Lundi :</h2>
+        </div>
+        <section class="mangement">
+            <div class="container">
+                <div class="card">
+                    <img src="repas/lundi/Brochette de boeuf avec pain.jpeg" alt="Pasta" class="food-img">
+                    <h3 class="title">Brochette de boeuf avec pain</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Dleicieux gout de grillade.</p>
+                    <div class="card-footer">
+                        <span class="price">100 XCFA + 100 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/lundi/ERU.jpeg" alt="French Fries" class="food-img">
+                    <h3 class="title">ERU</h3>
+                    <div class="stars">★★★★☆</div>
+                    <p class="description">Plat tradionnel favori.</p>
+                    <div class="card-footer">
+                        <span class="price">500 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/lundi/Macedoine.jpeg" alt="Chicken Shawarma" class="food-img">
+                    <h3 class="title">Macedoine</h3>
+                    <div class="stars">★★★☆☆</div>
+                    <p class="description">Pour un petit dejeuner en equilibre.</p>
+                    <div class="card-footer">
+                        <span class="price">500 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/lundi/Ndolet-frite de plantain.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Ndolet-frite de plantain</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Gouter l'essence de la culture DOUALA.</p>
+                    <div class="card-footer">
+                        <span class="price">500 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/lundi/Poisson brese.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Poisson brese</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Gouteraux produit de la mer.</p>
+                    <div class="card-footer">
+                        <span class="price">1000 XCFA + 75 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="jour">
+            <h2>Mardi :</h2>
+        </div>
+        <section class="mangement">
+            <div class="container">
+                <div class="card">
+                    <img src="repas/mardi/Macedoine.jpeg" alt="Pasta" class="food-img">
+                    <h3 class="title">Macedoine</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Pour un petit dejeuner en equilibre.</p>
+                    <div class="card-footer">
+                        <span class="price">500 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mardi/Poulet brese avec baton.jpeg" alt="French Fries" class="food-img">
+                    <h3 class="title">Poulet brese avec baton</h3>
+                    <div class="stars">★★★★☆</div>
+                    <p class="description">Gouter un poulet sans pareil.</p>
+                    <div class="card-footer">
+                        <span class="price">800 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mardi/Poulet DG.jpeg" alt="Chicken Shawarma" class="food-img">
+                    <h3 class="title">Poulet DG</h3>
+                    <div class="stars">★★★☆☆</div>
+                    <p class="description">Gouteraux poulet des chefs.</p>
+                    <div class="card-footer">
+                        <span class="price">1000 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mardi/Poulet frite de plantain.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Poulet frite de plantain</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Revenous sur des gouts plus familiés.</p>
+                    <div class="card-footer">
+                        <span class="price">800 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mardi/Poulet pane et frite de pommes.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Poulet pane et frite de pommes</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Le pouletle plus crostillant que vous ayez gouté.</p>
+                    <div class="card-footer">
+                        <span class="price">900 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="jour">
+            <h2>Mercredi :</h2>
+        </div>
+        <section class="mangement">
+            <div class="container">
+                <div class="card">
+                    <img src="repas/mardi/Poulet pane et frite de pommes.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Poulet pane et frite de pommes</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Le pouletle plus crostillant que vous ayez gouté.</p>
+                    <div class="card-footer">
+                        <span class="price">900 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mercredi/Risoto et poulet.jpeg" alt="French Fries" class="food-img">
+                    <h3 class="title">Risoto et poulet</h3>
+                    <div class="stars">★★★★☆</div>
+                    <p class="description">Riz particulierement delicieux accompagné d'un poulet savoureux.</p>
+                    <div class="card-footer">
+                        <span class="price">1200 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mercredi/Riz avec aricot blanc.jpeg" alt="Chicken Shawarma" class="food-img">
+                    <h3 class="title">Riz avec aricot blanc</h3>
+                    <div class="stars">★★★☆☆</div>
+                    <p class="description">un plat delicat mais delicieux.</p>
+                    <div class="card-footer">
+                        <span class="price">600 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mercredi/Riz et sauce aux gambasses.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Riz et sauce aux gambasses</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Riz accompagné d'une sauce aux gambasses.</p>
+                    <div class="card-footer">
+                        <span class="price">1300 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mercredi/Riz sauce tomote.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Riz sauce tomote</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Retournons sur nos base avec cette sauce tomate.</p>
+                    <div class="card-footer">
+                        <span class="price">500 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="jour">
+            <h2>Jeudi :</h2>
+        </div>
+        <section class="mangement">
+            <div class="container">
+                <div class="card">
+                    <img src="repas/mardi/Poulet brese avec baton.jpeg" alt="French Fries" class="food-img">
+                    <h3 class="title">Poulet brese avec baton</h3>
+                    <div class="stars">★★★★☆</div>
+                    <p class="description">Gouter un poulet sans pareil.</p>
+                    <div class="card-footer">
+                        <span class="price">800 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mardi/Poulet DG.jpeg" alt="Chicken Shawarma" class="food-img">
+                    <h3 class="title">Poulet DG</h3>
+                    <div class="stars">★★★☆☆</div>
+                    <p class="description">Gouteraux poulet des chefs.</p>
+                    <div class="card-footer">
+                        <span class="price">1000 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mardi/Poulet frite de plantain.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Poulet frite de plantain</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Revenous sur des gouts plus familiés.</p>
+                    <div class="card-footer">
+                        <span class="price">800 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mardi/Poulet pane et frite de pommes.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Poulet pane et frite de pommes</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Le pouletle plus crostillant que vous ayez gouté.</p>
+                    <div class="card-footer">
+                        <span class="price">900 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/mercredi/Risoto et poulet.jpeg" alt="French Fries" class="food-img">
+                    <h3 class="title">Risoto et poulet</h3>
+                    <div class="stars">★★★★☆</div>
+                    <p class="description">Riz particulierement delicieux accompagné d'un poulet savoureux.</p>
+                    <div class="card-footer">
+                        <span class="price">1200 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="jour">
+            <h2>Vendredi :</h2>
+        </div>
+        <section class="mangement">
+            <div class="container">
+                <div class="card">
+                    <img src="repas/mercredi/Risoto et poulet.jpeg" alt="French Fries" class="food-img">
+                    <h3 class="title">Risoto et poulet</h3>
+                    <div class="stars">★★★★☆</div>
+                    <p class="description">Riz particulierement delicieux accompagné d'un poulet savoureux.</p>
+                    <div class="card-footer">
+                        <span class="price">1200 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/vendredi/Riz sauce tomate.jpeg" alt="French Fries" class="food-img">
+                    <h3 class="title">Risoto et poulet</h3>
+                    <div class="stars">★★★★☆</div>
+                    <p class="description">Riz particulierement delicieux accompagné d'un poulet savoureux.</p>
+                    <div class="card-footer">
+                        <span class="price">1200 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/vendredi/Salade.jpeg" alt="Chicken Shawarma" class="food-img">
+                    <h3 class="title">Pour un dejeuner en equilibre</h3>
+                    <div class="stars">★★★☆☆</div>
+                    <p class="description">Salade vert + avocat = Santé de fer.</p>
+                    <div class="card-footer">
+                        <span class="price">500 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/vendredi/Spaguetti bolognese.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Spaguetti bolognese</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Degustons ensemble une specialité Italienne.</p>
+                    <div class="card-footer">
+                        <span class="price">800 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="repas/vendredi/Taro sauce jaune.jpeg" alt="Fish Curry" class="food-img">
+                    <h3 class="title">Taro sauce jaune</h3>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Revisitons cette specialité de l'Ouest Cameroun.</p>
+                    <div class="card-footer">
+                        <span class="price">1000 XCFA</span>
+                        <button class="add-btn">Commender</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+         
+        
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Projet Azimut - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

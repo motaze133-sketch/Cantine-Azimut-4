@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantine Azimut - Inscription</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="view-transition" content="same-origin">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="logo_institut-superieur-azimut-isa_20190801183548.jpg" alt="logo">
+                <h1>Cazimut</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="inscription.html" class="active"><i class="fas fa-user-plus"></i> Inscription</a></li>
+                <li><a href="menu.html"><i class="fas fa-utensil-spoon"></i> Menus</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+    <p class="tp-note">Attention : ce site web n'est qu'un TP et n'est pas destiné à un usage réel</p>
+    <main  id="inscription" class="form-container">
+        <h2><i class="fas fa-user-edit"></i> Inscription Élève</h2>
+        
+        <form id="inscriptionForm">
+            <div class="form-group">
+                <label for="nom"><i class="fas fa-user"></i> Nom :</label>
+                <input type="text" id="nom" placeholder="Votre nom">
+                <span class="error-message" id="nomError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="prenom"><i class="fas fa-user"></i> Prénom :</label>
+                <input type="text" id="prenom" placeholder="Votre prénom">
+                <span class="error-message" id="prenomError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="classe"><i class="fas fa-graduation-cap"></i> Niveau :</label>
+                <select id="classe">
+                    <option value="">Sélectionnez votre niveau</option>
+                    <option value="niveau 1">Niveau 1</option>
+                    <option value="niveau 2">Niveau 2</option>
+                    <option value="licence">Licence</option>
+                    <option value="master">Master</option>
+                </select>
+                <br><br>
+                <label for="formation"><i class="fas fa-book-open"></i> Formation:</label>
+                <select name="filiere" id="filiere">
+                    <option value="management">Management</option>
+                    <option value="education">Education</option>
+                    <option value="business et finance">Business et finance</option>
+                    <option value="gestion">Gestion</option>
+                    <option value="carrieres juridiques">Carrieres juridiques</option>
+                    <option value="genie civil">Genie civil</option>
+                    <option value="sante">Sante</option>
+                    <option value="genie informatique">Genie informatique</option>
+                </select>
+                <span class="error-message" id="classeError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email"><i class="fas fa-envelope"></i> Email :</label>
+                <input type="email" id="email" placeholder="exemple@email.com">
+                <span class="error-message" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="telephone"><i class="fas fa-phone"></i> Téléphone :</label>
+                <input type="tel" id="telephone" placeholder="06 12 34 56 78">
+                <span class="error-message" id="telephoneError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="date"><i class="fas fa-calendar"></i> Date d'inscription :</label>
+                <input type="date" id="date">
+                <span class="error-message" id="dateError"></span>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="vegetarien">
+                <label for="vegetarien"><i class="fas fa-leaf"></i> Option végétarienne</label>
+            </div>
+
+            <div class="form-group">
+                <label for="jours"><i class="fas fa-calendar-day"></i> Jours de fréquentation :</label>
+                <div class="checkbox-grid">
+                    <label><input type="checkbox" name="jours" value="lundi"> Lundi</label>
+                    <label><input type="checkbox" name="jours" value="mardi"> Mardi</label>
+                    <label><input type="checkbox" name="jours" value="mercredi"> Mercredi</label>
+                    <label><input type="checkbox" name="jours" value="jeudi"> Jeudi</label>
+                    <label><input type="checkbox" name="jours" value="vendredi"> Vendredi</label>
+                </div>
+                <span class="error-message" id="joursError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="allergies"><i class="fas fa-allergies"></i> Allergies (optionnel) :</label>
+                <textarea id="allergies" placeholder="Précisez vos allergies alimentaires..."></textarea>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="btn"><i class="fas fa-check"></i> S'inscrire</button>
+                <button type="reset" class="btn secondary"><i class="fas fa-redo"></i> Réinitialiser</button>
+            </div>
+        </form>
+
+        <div id="confirmationMessage" class="confirmation hidden">
+            <i class="fas fa-check-circle"></i>
+            <h3>Inscription réussie !</h3>
+            <p>Votre inscription a été enregistrée avec succès.</p>
+            <button onclick="location.href='index.html'" class="btn">Retour à l'accueil</button>
+        </div>
+    </main>
+
+    <footer>
+       <div class="footer-bottom">
+        <p>&copy; 2026 Projet Azimut - Tous droits réservés.</p>
+       </div>
+   </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
